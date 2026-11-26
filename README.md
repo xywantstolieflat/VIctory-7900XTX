@@ -62,7 +62,7 @@ git clone https://github.com/avatarmanz/VIctory-7900XTX
 cd VIctory-7900XTX
 copy victory.example.toml victory.toml      # then set your paths, outside this folder
 cargo build --locked --profile diag -p victory --features diagnostics
-scripts\play.ps1 -Exe <path of your copy's executable>
+.\scripts\play.ps1 -Exe (Read-Host 'Enter the full path to your game executable')
 ```
 
 `scripts\play.ps1 -Safe` leaves out the newest, faster ways; try it first when
